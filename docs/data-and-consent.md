@@ -13,7 +13,7 @@ Add one row per data source you use.
 
 | Source | Type (human / AI) | License | Link | Added by | Notes |
 |---|---|---|---|---|---|
-| HC3 | Mostly text; used for general AI-vs-human patterns | Check dataset card | | | |
+| HC3 | Human & AI text (comparison corpus) | CC-BY-SA-4.0 (stricter source subset licenses apply) | https://huggingface.co/datasets/Hello-SimpleAI/HC3 | @Chathuka-Pehesara | Fetched via `data/fetch_hc3.py` into gitignored `data/raw/hc3_filtered.jsonl`; used for general AI-vs-human patterns |
 | Self-generated | AI code | n/a (record generator + prompt set) | | | |
 
 ## Future: consent for real submissions (Phase 3)
