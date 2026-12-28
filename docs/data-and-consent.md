@@ -18,6 +18,10 @@ Add one row per data source you use.
 
 ## Future: consent for real submissions (Phase 3)
 
-Registration for events should include an opt-in line, for example: *"Submissions may be analyzed
-for an internal originality-signal research project."* Real submissions are stored privately,
-used only for calibration, and are never published or used for punitive scoring.
+### Registration form opt-in line
+
+> *"I agree to let my submission be used privately for internal originality-signal research to help improve Codewatch. My code will never be published, and any score will never be used to penalise me or affect my event results."*
+
+### How consented submissions are handled
+
+If you opt in, your submission will only be used by the Codewatch team to test and calibrate our originality-signal research model so it becomes fairer and more accurate over time. All consented submissions are stored privately, separated from the public repository, and are never published or shared outside the team. We only look at general coding patterns to reduce false alarms and improve explanations. Any score produced by Codewatch is strictly a research signal — it is never used to accuse anyone of cheating, deduct marks, or penalise participants in any way. Opting in is completely optional and will not affect your participation or judging.
